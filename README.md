@@ -1,4 +1,58 @@
-> **Ovia Inc fork** — We maintain this fork of [aws/aws-emulator](https://github.com/aws/aws-emulator). Ovia Inc modifications: documentation and evaluation notes are added at the top of this README over time; the code and content are otherwise unchanged from the fork point. Upstream credit: AWS. License: CC0-1.0 (see LICENSE).
+# Ovia Inc — AWS Emulator (fork of aws/aws-emulator)
+
+We maintain this fork of [aws/aws-emulator](https://github.com/aws/aws-emulator), AWS Emulator: a local emulator of the AWS APIs, built to test software without calling AWS. Upstream credit: AWS. Licence: CC0-1.0 (see LICENSE).
+
+**Our main site:** https://oviainc.github.io/ai-services/
+
+**Upstream repository:** https://github.com/aws/aws-emulator
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+## What this is
+
+The local AWS emulation seat of the infrastructure shelf in our collection:
+
+- The complete upstream project at the fork point: a local program that serves an AWS API endpoint on a developer machine, on a development server, or in continuous integration, with no AWS account needed and requests going to the emulator rather than to AWS.
+- Two run shapes: server mode, where the AWS CLI or an AWS SDK points at the emulator endpoint through environment variables, and embedded mode, where the emulator's HTTP client passes into Rust tests directly.
+- A documented agent path: the upstream quick start installs an aws-emulator skill and has an AI coding agent set the emulator up (AWS CLI 2.35.0 or later), beside the Linux package route and the Docker route for Windows and macOS.
+- Stated limits, in the upstream text itself: the emulator is for building and testing, not for production workloads or security testing, and carries no additional service fee.
+- Upstream carries about 10,300 stars at the time of this pass.
+
+## Story
+
+AWS Emulator surfaced in the Hacker News scan of November 12, 2026 and was forked the same day, at the snapshot recorded by merge base 7753983. The collection already held third-party local cloud emulation on the infrastructure shelf; the gap was the AWS-published reference itself, the emulator whose behaviour the third-party seats are ultimately compared against. This fork holds that reference: the official local stand-in for the AWS APIs, kept so that emulation claims anywhere else on the shelf have a first-party yardstick.
+
+What we evaluate here:
+
+- **API coverage and fidelity**: which AWS APIs the emulator serves and how closely its responses track the real services on the workloads under test.
+- **Embedded mode in practice**: Rust tests against the in-process client, for speed and determinism, against the same tests pointed at server mode.
+- **The agent setup path**: the shipped skill and the coding-agent quick start, end to end, as the measure of agent-ready local infrastructure.
+- **Drift discipline**: the fork stands 16,132 commits behind upstream, so evaluation treats this tree as a dated snapshot; any adoption starts from a reviewed refresh, never from this tree as it stands.
+
+Where the project fits our work:
+
+- **AI agents**: agents that build and test cloud software need a safe AWS-shaped target; the emulator is that target, local and free of account risk.
+- **Context engineering**: the skill-based setup packages the emulator's context into the agent's own flow; the evaluation covers how completely that package carries.
+- **Business intelligence and data**: pipelines and dashboards under development can run against emulated services before any real account is touched.
+- **Virtual production**, a lighter fit: render and asset pipelines that call AWS APIs in production can be rehearsed locally against the emulator first.
+
+## Languages
+
+Upstream ships no translated README editions in this repository, so the French and Spanish editions of the Ovia section follow here; the upstream body below stands in its original English.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. AWS Emulator figure sur l'étagère infrastructure de notre collection comme la référence publiée par AWS pour l'émulation locale des API AWS : un programme local qui sert un point de terminaison AWS sur une machine de développement, un serveur de développement ou en intégration continue, sans compte AWS. Nous évaluons la couverture des API, le mode intégré pour les tests Rust et le parcours d'installation par agent que la documentation amont décrit.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. AWS Emulator está en el estante de infraestructura de nuestra colección como la referencia publicada por AWS para la emulación local de las API de AWS: un programa local que sirve un punto de conexión de AWS en una máquina de desarrollo, un servidor de desarrollo o en integración continua, sin cuenta de AWS. Evaluamos la cobertura de las API, el modo integrado para las pruebas de Rust y la ruta de instalación por agente que describe la documentación original.
+
+## Modifications by Ovia Inc
+
+Documentation only. Upstream code and content are unchanged from the fork point, except for documentation notes added in November 2026: a modification reference on November 12, 2026, replaced by this expanded treatment (Ovia section, story, language editions, and repository details) on November 30, 2026. Where a later commit in this repository says otherwise, that commit governs.
 
 # AWS Emulator README
 
