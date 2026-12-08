@@ -8,7 +8,7 @@ We maintain this fork of [aws/aws-emulator](https://github.com/aws/aws-emulator)
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 ## What this is
 
@@ -44,11 +44,11 @@ Upstream ships no translated README editions in this repository, so the French a
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. AWS Emulator figure sur l'étagère infrastructure de notre collection comme la référence publiée par AWS pour l'émulation locale des API AWS : un programme local qui sert un point de terminaison AWS sur une machine de développement, un serveur de développement ou en intégration continue, sans compte AWS. Nous évaluons la couverture des API, le mode intégré pour les tests Rust et le parcours d'installation par agent que la documentation amont décrit.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. AWS Emulator figure sur l'étagère infrastructure de notre collection comme la référence publiée par AWS pour l'émulation locale des API AWS : un programme local qui sert un point de terminaison AWS sur une machine de développement, un serveur de développement ou en intégration continue, sans compte AWS. Nous évaluons la couverture des API, le mode intégré pour les tests Rust et le parcours d'installation par agent que la documentation amont décrit.
 
 ### OVIA en español
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. AWS Emulator está en el estante de infraestructura de nuestra colección como la referencia publicada por AWS para la emulación local de las API de AWS: un programa local que sirve un punto de conexión de AWS en una máquina de desarrollo, un servidor de desarrollo o en integración continua, sin cuenta de AWS. Evaluamos la cobertura de las API, el modo integrado para las pruebas de Rust y la ruta de instalación por agente que describe la documentación original.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. AWS Emulator está en el estante de infraestructura de nuestra colección como la referencia publicada por AWS para la emulación local de las API de AWS: un programa local que sirve un punto de conexión de AWS en una máquina de desarrollo, un servidor de desarrollo o en integración continua, sin cuenta de AWS. Evaluamos la cobertura de las API, el modo integrado para las pruebas de Rust y la ruta de instalación por agente que describe la documentación original.
 
 ## Modifications by Ovia Inc
 
